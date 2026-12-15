@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../AppResources/AppResources.csproj" />
   <Project Path="Lab1.csproj" />
 </Solution>

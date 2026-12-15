@@ -1,0 +1,835 @@
+{
+    "language.fr": {
+        "ru": "Французский",
+        "en": "French"
+    },
+    "app.title": {
+        "ru": "Лабораторная 1-3",
+        "en": "Lab 1-3"
+    },
+    "tab.settings": {
+        "ru": "Настройки",
+        "en": "Settings"
+    },
+    "tab.palette": {
+        "ru": "Цветовая палитра",
+        "en": "Color palette"
+    },
+    "tab.controls": {
+        "ru": "Элементы управления",
+        "en": "Controls"
+    },
+    "tab.layouts": {
+        "ru": "Контейнеры компоновки",
+        "en": "Layout containers"
+    },
+    "tab.bindings": {
+        "ru": "Типы привязки",
+        "en": "Binding types"
+    },
+    "settings.personalization": {
+        "ru": "Персонализация",
+        "en": "Personalization"
+    },
+    "settings.theme": {
+        "ru": "Тема приложения:",
+        "en": "App theme:"
+    },
+    "settings.language": {
+        "ru": "Язык приложения:",
+        "en": "App language:"
+    },
+    "settings.font": {
+        "ru": "Настройки шрифта",
+        "en": "Font settings"
+    },
+    "settings.fontStyle": {
+        "ru": "Стиль шрифта:",
+        "en": "Font style:"
+    },
+    "settings.fontSize": {
+        "ru": "Размер шрифта:",
+        "en": "Font size:"
+    },
+    "theme.light": {
+        "ru": "Светлая",
+        "en": "Light"
+    },
+    "theme.dark": {
+        "ru": "Тёмная",
+        "en": "Dark"
+    },
+    "theme.system": {
+        "ru": "Системная",
+        "en": "System"
+    },
+    "palette.currentTheme": {
+        "ru": "Текущая тема приложения:",
+        "en": "Current app theme:"
+    },
+    "palette.primary": {
+        "ru": "Основной цвет",
+        "en": "Primary color"
+    },
+    "palette.primaryName": {
+        "ru": "Глубокий розовый",
+        "en": "Deep pink"
+    },
+    "palette.accent": {
+        "ru": "Акцентный цвет",
+        "en": "Accent color"
+    },
+    "palette.accentName": {
+        "ru": "Синий экран смерти",
+        "en": "Blue screen of death"
+    },
+    "palette.indicators": {
+        "ru": "Индикаторные цвета",
+        "en": "Indicator colors"
+    },
+    "palette.successName": {
+        "ru": "Вердепомовый",
+        "en": "Apple green"
+    },
+    "palette.errorName": {
+        "ru": "Бисмарк-фуриозо",
+        "en": "Bismarck-furioso"
+    },
+    "palette.infoName": {
+        "ru": "Сигнальный жёлтый",
+        "en": "Signal yellow"
+    },
+    "palette.success": {
+        "ru": "Успех",
+        "en": "Success"
+    },
+    "palette.error": {
+        "ru": "Ошибка",
+        "en": "Error"
+    },
+    "palette.info": {
+        "ru": "Информация",
+        "en": "Information"
+    },
+    "col.color": {
+        "ru": "Цвет",
+        "en": "Color"
+    },
+    "col.rgb": {
+        "ru": "RGB код",
+        "en": "RGB code"
+    },
+    "col.name": {
+        "ru": "Наименование",
+        "en": "Name"
+    },
+    "col.id": {
+        "ru": "ID",
+        "en": "ID"
+    },
+    "col.value": {
+        "ru": "Значение",
+        "en": "Value"
+    },
+    "controls.buttons": {
+        "ru": "Кнопки (обычные, пиктограммы, переключатели)",
+        "en": "Buttons (regular, icons, toggles)"
+    },
+    "controls.primary": {
+        "ru": "Основной",
+        "en": "Primary"
+    },
+    "controls.accent": {
+        "ru": "Акцентный",
+        "en": "Accent"
+    },
+    "controls.primaryBtn": {
+        "ru": "Основная",
+        "en": "Primary"
+    },
+    "controls.accentBtn": {
+        "ru": "Акцентная",
+        "en": "Accent"
+    },
+    "controls.infoBtn": {
+        "ru": "Инфо",
+        "en": "Info"
+    },
+    "controls.regular": {
+        "ru": "Обычные:",
+        "en": "Regular:"
+    },
+    "controls.icons": {
+        "ru": "Пиктограммы:",
+        "en": "Icons:"
+    },
+    "controls.toggles": {
+        "ru": "Переключатели:",
+        "en": "Toggles:"
+    },
+    "controls.inputs": {
+        "ru": "Элементы ввода и выбора",
+        "en": "Input and selection controls"
+    },
+    "controls.outputs": {
+        "ru": "Элементы вывода текста",
+        "en": "Text output elements"
+    },
+    "controls.tree": {
+        "ru": "TreeView",
+        "en": "TreeView"
+    },
+    "controls.grid": {
+        "ru": "DataGrid",
+        "en": "DataGrid"
+    },
+    "controls.progress": {
+        "ru": "ProgressBar",
+        "en": "ProgressBar"
+    },
+    "controls.tooltips": {
+        "ru": "Всплывающие подсказки",
+        "en": "Tooltips"
+    },
+    "controls.menus": {
+        "ru": "Меню и контекстное меню",
+        "en": "Menus and context menu"
+    },
+    "controls.navigate": {
+        "ru": "Наведите",
+        "en": "Hover me"
+    },
+    "controls.add": {
+        "ru": "Добавить",
+        "en": "Add"
+    },
+    "controls.edit": {
+        "ru": "Изменить",
+        "en": "Edit"
+    },
+    "controls.delete": {
+        "ru": "Удалить",
+        "en": "Delete"
+    },
+    "controls.copy": {
+        "ru": "Копировать",
+        "en": "Copy"
+    },
+    "controls.paste": {
+        "ru": "Вставить",
+        "en": "Paste"
+    },
+    "controls.source": {
+        "ru": "Основной (Источник)",
+        "en": "Primary (Source)"
+    },
+    "controls.target": {
+        "ru": "Акцентный (Цель)",
+        "en": "Accent (Target)"
+    },
+    "controls.primaryLabel": {
+        "ru": "Основной (Label)",
+        "en": "Primary (Label)"
+    },
+    "controls.accentLabel": {
+        "ru": "Акцентный (Label)",
+        "en": "Accent (Label)"
+    },
+    "controls.successLabel": {
+        "ru": "Успех (Label)",
+        "en": "Success (Label)"
+    },
+    "controls.errorLabel": {
+        "ru": "Ошибка (Label)",
+        "en": "Error (Label)"
+    },
+    "controls.infoLabel": {
+        "ru": "Информация (Label)",
+        "en": "Info (Label)"
+    },
+    "controls.item1": {
+        "ru": "Пункт 1",
+        "en": "Item 1"
+    },
+    "controls.item2": {
+        "ru": "Пункт 2",
+        "en": "Item 2"
+    },
+    "controls.item3": {
+        "ru": "Пункт 3",
+        "en": "Item 3"
+    },
+    "controls.variant1": {
+        "ru": "Вариант 1",
+        "en": "Option 1"
+    },
+    "controls.variant2": {
+        "ru": "Вариант 2",
+        "en": "Option 2"
+    },
+    "controls.variant3": {
+        "ru": "Вариант 3",
+        "en": "Option 3"
+    },
+    "controls.importantText": {
+        "ru": "Важный текст",
+        "en": "Important text"
+    },
+    "controls.info1": {
+        "ru": "Инфо 1",
+        "en": "Info 1"
+    },
+    "controls.info2": {
+        "ru": "Инфо 2",
+        "en": "Info 2"
+    },
+    "controls.info3": {
+        "ru": "Инфо 3",
+        "en": "Info 3"
+    },
+    "controls.infoText": {
+        "ru": "Информационный текст",
+        "en": "Informational text"
+    },
+    "controls.errorItem1": {
+        "ru": "Ошибка 1",
+        "en": "Error 1"
+    },
+    "controls.errorItem2": {
+        "ru": "Ошибка 2",
+        "en": "Error 2"
+    },
+    "controls.errorItem3": {
+        "ru": "Ошибка 3",
+        "en": "Error 3"
+    },
+    "rich.definedBy": {
+        "ru": "Обозначается цветом:",
+        "en": "Defined by color:"
+    },
+    "tooltips.primary": {
+        "ru": "Это подсказка основного цвета",
+        "en": "Primary color tooltip"
+    },
+    "tooltips.accent": {
+        "ru": "Это подсказка акцентного цвета",
+        "en": "Accent color tooltip"
+    },
+    "tooltips.success": {
+        "ru": "Операция выполнена успешно",
+        "en": "Operation completed successfully"
+    },
+    "tooltips.error": {
+        "ru": "Произошла ошибка",
+        "en": "An error occurred"
+    },
+    "tooltips.info": {
+        "ru": "Информационное сообщение",
+        "en": "Information message"
+    },
+    "tooltips.copy": {
+        "ru": "Копировать выбранные строки из таблицы",
+        "en": "Copy selected rows from the table"
+    },
+    "tooltips.paste": {
+        "ru": "Вставить в другую таблицу",
+        "en": "Paste into the other table"
+    },
+    "menus.file": {
+        "ru": "Файл",
+        "en": "File"
+    },
+    "menus.edit": {
+        "ru": "Правка",
+        "en": "Edit"
+    },
+    "menus.view": {
+        "ru": "Вид",
+        "en": "View"
+    },
+    "menus.help": {
+        "ru": "Справка",
+        "en": "Help"
+    },
+    "menus.new": {
+        "ru": "Создать",
+        "en": "New"
+    },
+    "menus.open": {
+        "ru": "Открыть",
+        "en": "Open"
+    },
+    "menus.save": {
+        "ru": "Сохранить",
+        "en": "Save"
+    },
+    "menus.exit": {
+        "ru": "Выход",
+        "en": "Exit"
+    },
+    "menus.cut": {
+        "ru": "Вырезать",
+        "en": "Cut"
+    },
+    "menus.copy": {
+        "ru": "Копировать",
+        "en": "Copy"
+    },
+    "menus.zoomIn": {
+        "ru": "Увеличить",
+        "en": "Zoom in"
+    },
+    "menus.zoomOut": {
+        "ru": "Уменьшить",
+        "en": "Zoom out"
+    },
+    "menus.reset": {
+        "ru": "Сбросить",
+        "en": "Reset"
+    },
+    "menus.about": {
+        "ru": "О программе",
+        "en": "About"
+    },
+    "menus.ctxHint": {
+        "ru": "Правой кнопкой мыши вызовите контекстное меню",
+        "en": "Right-click to open the context menu"
+    },
+    "menus.ctxClick": {
+        "ru": "Кликните правой кнопкой здесь",
+        "en": "Right-click here"
+    },
+    "menus.errorUnavailable": {
+        "ru": "Ошибка: недоступно",
+        "en": "Error: unavailable"
+    },
+    "layouts.stack": {
+        "ru": "StackPanel (без переноса)",
+        "en": "StackPanel (no wrap)"
+    },
+    "layouts.grid": {
+        "ru": "Grid (3x3)",
+        "en": "Grid (3x3)"
+    },
+    "layouts.wrap": {
+        "ru": "WrapPanel (перенос)",
+        "en": "WrapPanel (wrap)"
+    },
+    "layouts.dock": {
+        "ru": "DockPanel (заполнение)",
+        "en": "DockPanel (fill)"
+    },
+    "layouts.canvas": {
+        "ru": "Canvas (координаты)",
+        "en": "Canvas (coordinates)"
+    },
+    "binds.oneWay": {
+        "ru": "1. OneWay (Односторонняя: только из ViewModel в View)",
+        "en": "1. OneWay (ViewModel to View only)"
+    },
+    "binds.twoWay": {
+        "ru": "2. TwoWay (Двусторонняя, UpdateSourceTrigger=PropertyChanged)",
+        "en": "2. TwoWay (two-way, UpdateSourceTrigger=PropertyChanged)"
+    },
+    "binds.oneWayToSource": {
+        "ru": "3. OneWayToSource (Только из View в ViewModel, UpdateSourceTrigger=LostFocus)",
+        "en": "3. OneWayToSource (View to ViewModel only, UpdateSourceTrigger=LostFocus)"
+    },
+    "binds.explicit": {
+        "ru": "4. Explicit (Явное обновление по команде)",
+        "en": "4. Explicit (explicit update by command)"
+    },
+    "binds.changeOneWay": {
+        "ru": "Изменить источник OneWay",
+        "en": "Change OneWay source"
+    },
+    "binds.updateExplicit": {
+        "ru": "Обновить источник явно (UpdateSource)",
+        "en": "Update source explicitly (UpdateSource)"
+    },
+    "binds.twoWayLive": {
+        "ru": "Значение в ViewModel прямо сейчас: {0}",
+        "en": "Value in ViewModel right now: {0}"
+    },
+    "binds.owtsHint": {
+        "ru": "Введите текст выше. Он уйдет в ViewModel, но если изменить свойство в коде, UI не обновится.",
+        "en": "Type text above. It goes to the ViewModel, but if the property changes in code, the UI won't update."
+    },
+    "binds.onewayText": {
+        "ru": "Исходный текст (OneWay)",
+        "en": "Source text (OneWay)"
+    },
+    "binds.onewayUpdated": {
+        "ru": "Обновлено в",
+        "en": "Updated at"
+    },
+    "binds.twoWayText": {
+        "ru": "Редактируйте меня (TwoWay)",
+        "en": "Edit me (TwoWay)"
+    },
+    "binds.explicitText": {
+        "ru": "Текст для явного обновления",
+        "en": "Text for explicit update"
+    },
+    "misc.newValue": {
+        "ru": "Новое значение",
+        "en": "New value"
+    },
+    "misc.changed": {
+        "ru": "Изменено: ",
+        "en": "Changed: "
+    },
+    "misc.copySuffix": {
+        "ru": " (копия)",
+        "en": " (copy)"
+    },
+    "color.p1": {
+        "ru": "Глубокий розовый",
+        "en": "Deep pink"
+    },
+    "color.p2": {
+        "ru": "Дикая клубника Крайола",
+        "en": "Wild strawberry (Crayola)"
+    },
+    "color.p3": {
+        "ru": "Маджента Крайола",
+        "en": "Magenta (Crayola)"
+    },
+    "color.p4": {
+        "ru": "Светло-вишнёвый Крайола",
+        "en": "Light cherry (Crayola)"
+    },
+    "color.p5": {
+        "ru": "Амарантовый светло-вишнёвый",
+        "en": "Amaranth light cherry"
+    },
+    "color.p6": {
+        "ru": "Умеренный фиолетово-красный",
+        "en": "Moderate purple-red"
+    },
+    "color.p7": {
+        "ru": "Персидский розовый",
+        "en": "Persian pink"
+    },
+    "color.p8": {
+        "ru": "Мовеин, анилиновый пурпур",
+        "en": "Mauveine"
+    },
+    "color.p9": {
+        "ru": "Модная фуксия",
+        "en": "Fashion fuchsia"
+    },
+    "color.p10": {
+        "ru": "Звезды в шоке",
+        "en": "Shocked stars"
+    },
+    "color.p11": {
+        "ru": "Экстравагантный розовый Крайола",
+        "en": "Extravagant pink (Crayola)"
+    },
+    "color.a1": {
+        "ru": "Синий экран смерти",
+        "en": "Blue screen of death"
+    },
+    "color.a2": {
+        "ru": "Синяя пыль",
+        "en": "Blue dust"
+    },
+    "color.a3": {
+        "ru": "Глубокий фиолетовый",
+        "en": "Deep violet"
+    },
+    "color.a4": {
+        "ru": "Тёмный аспидно-синий",
+        "en": "Dark slate blue"
+    },
+    "color.a5": {
+        "ru": "Насыщенный пурпурно-синий",
+        "en": "Rich purple-blue"
+    },
+    "color.a6": {
+        "ru": "Насыщенный фиолетовый",
+        "en": "Rich violet"
+    },
+    "color.a7": {
+        "ru": "Кобальт синий",
+        "en": "Cobalt blue"
+    },
+    "color.a8": {
+        "ru": "Фиолетово-синий Крайола",
+        "en": "Purple-blue (Crayola)"
+    },
+    "color.a9": {
+        "ru": "Синяя лазурь",
+        "en": "Blue azure"
+    },
+    "color.a10": {
+        "ru": "Королевский синий",
+        "en": "Royal blue"
+    },
+    "color.a11": {
+        "ru": "Синий Крайола",
+        "en": "Blue (Crayola)"
+    },
+    "color.s1": {
+        "ru": "Вердепомовый",
+        "en": "Apple green"
+    },
+    "color.s2": {
+        "ru": "Лаймово-зелёный",
+        "en": "Lime green"
+    },
+    "color.s3": {
+        "ru": "Лайм",
+        "en": "Lime"
+    },
+    "color.s4": {
+        "ru": "Ярко-зелёный",
+        "en": "Bright green"
+    },
+    "color.s5": {
+        "ru": "Зелёная лужайка",
+        "en": "Lawn green"
+    },
+    "color.s6": {
+        "ru": "Шартрёз",
+        "en": "Chartreuse"
+    },
+    "color.s7": {
+        "ru": "Ирландский зелёный",
+        "en": "Irish green"
+    },
+    "color.s8": {
+        "ru": "Тёмный пастельно-зелёный",
+        "en": "Dark pastel green"
+    },
+    "color.s9": {
+        "ru": "Малахитовый",
+        "en": "Malachite"
+    },
+    "color.s10": {
+        "ru": "Кричащий зелёный",
+        "en": "Screaming green"
+    },
+    "color.s11": {
+        "ru": "Весенне-зелёный",
+        "en": "Spring green"
+    },
+    "color.e1": {
+        "ru": "Бисмарк-фуриозо",
+        "en": "Bismarck-furioso"
+    },
+    "color.e2": {
+        "ru": "Глубокий красно-оранжевый",
+        "en": "Deep red-orange"
+    },
+    "color.e3": {
+        "ru": "Бордо",
+        "en": "Bordeaux"
+    },
+    "color.e4": {
+        "ru": "Транспортный красный",
+        "en": "Transport red"
+    },
+    "color.e5": {
+        "ru": "Яркий красно-оранжевый",
+        "en": "Bright red-orange"
+    },
+    "color.e6": {
+        "ru": "Транспортный оранжевый",
+        "en": "Transport orange"
+    },
+    "color.e7": {
+        "ru": "Томатно-красный",
+        "en": "Tomato red"
+    },
+    "color.e8": {
+        "ru": "Сигнальный красный",
+        "en": "Signal red"
+    },
+    "color.e9": {
+        "ru": "Карминно-красный",
+        "en": "Carmine red"
+    },
+    "color.e10": {
+        "ru": "Огненно-красный",
+        "en": "Fire red"
+    },
+    "color.e11": {
+        "ru": "Кораллово-красный",
+        "en": "Coral red"
+    },
+    "color.i1": {
+        "ru": "Сигнальный жёлтый",
+        "en": "Signal yellow"
+    },
+    "color.i2": {
+        "ru": "Яркий зеленовато-жёлтый",
+        "en": "Bright greenish-yellow"
+    },
+    "color.i3": {
+        "ru": "Цвет Яндекса",
+        "en": "Yandex color"
+    },
+    "color.i4": {
+        "ru": "Янтарный",
+        "en": "Amber"
+    },
+    "color.i5": {
+        "ru": "Отборный жёлтый",
+        "en": "Selective yellow"
+    },
+    "color.i6": {
+        "ru": "Ярко-жёлтый",
+        "en": "Bright yellow"
+    },
+    "color.i7": {
+        "ru": "Шафран",
+        "en": "Saffron"
+    },
+    "color.i8": {
+        "ru": "Блестящий жёлтый",
+        "en": "Brilliant yellow"
+    },
+    "color.i9": {
+        "ru": "Восход солнца",
+        "en": "Sunrise"
+    },
+    "color.i10": {
+        "ru": "Шафраново-жёлтый",
+        "en": "Saffron yellow"
+    },
+    "color.i11": {
+        "ru": "Грушевый",
+        "en": "Pear"
+    },
+    "data.accent.1": {
+        "ru": "Абрикос",
+        "en": "Apricot"
+    },
+    "data.accent.2": {
+        "ru": "Ананас",
+        "en": "Pineapple"
+    },
+    "data.accent.3": {
+        "ru": "Арбуз",
+        "en": "Watermelon"
+    },
+    "data.success.1": {
+        "ru": "Помыть кота",
+        "en": "Wash the cat"
+    },
+    "data.success.2": {
+        "ru": "Выучить английский",
+        "en": "Learn English"
+    },
+    "data.success.3": {
+        "ru": "Приготовить обед",
+        "en": "Cook lunch"
+    },
+    "data.mistake.1": {
+        "ru": "Синтаксическая",
+        "en": "Syntax"
+    },
+    "data.mistake.2": {
+        "ru": "Логическая",
+        "en": "Logic"
+    },
+    "data.mistake.3": {
+        "ru": "Пунктуационная",
+        "en": "Punctuation"
+    },
+    "data.info.1": {
+        "ru": "Начало в 19.20",
+        "en": "Starts at 19:20"
+    },
+    "data.info.2": {
+        "ru": "Нельзя курить",
+        "en": "No smoking"
+    },
+    "data.info.3": {
+        "ru": "Окончание в 19.30",
+        "en": "Ends at 19:30"
+    },
+    "tree.level1": {
+        "ru": "Уровень 1",
+        "en": "Level 1"
+    },
+    "tree.level21": {
+        "ru": "Уровень 2.1",
+        "en": "Level 2.1"
+    },
+    "tree.level22": {
+        "ru": "Уровень 2.2",
+        "en": "Level 2.2"
+    },
+    "tree.level31": {
+        "ru": "Уровень 3.1",
+        "en": "Level 3.1"
+    },
+    "tree.level12": {
+        "ru": "Уровень 1.2",
+        "en": "Level 1.2"
+    },
+    "tree.sectionA": {
+        "ru": "Раздел A",
+        "en": "Section A"
+    },
+    "tree.subA1": {
+        "ru": "Подраздел A1",
+        "en": "Subsection A1"
+    },
+    "tree.subA2": {
+        "ru": "Подраздел A2",
+        "en": "Subsection A2"
+    },
+    "tree.sectionB": {
+        "ru": "Раздел B",
+        "en": "Section B"
+    },
+    "tree.done": {
+        "ru": "Завершено",
+        "en": "Completed"
+    },
+    "tree.task1": {
+        "ru": "Задача 1",
+        "en": "Task 1"
+    },
+    "tree.task2": {
+        "ru": "Задача 2",
+        "en": "Task 2"
+    },
+    "tree.inProgress": {
+        "ru": "В процессе",
+        "en": "In progress"
+    },
+    "tree.critical": {
+        "ru": "Критические",
+        "en": "Critical"
+    },
+    "tree.warning": {
+        "ru": "Предупреждение",
+        "en": "Warning"
+    },
+    "tree.warning1": {
+        "ru": "Предупреждение 1",
+        "en": "Warning 1"
+    },
+    "tree.help": {
+        "ru": "Справка",
+        "en": "Help"
+    },
+    "tree.rules": {
+        "ru": "Правила",
+        "en": "Rules"
+    },
+    "language.ru": {
+        "ru": "Русский",
+        "en": "Russian"
+    },
+    "language.en": {
+        "ru": "Английский",
+        "en": "English"
+    }
+}
+
