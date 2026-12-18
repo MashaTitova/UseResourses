@@ -830,6 +830,14 @@
     "language.en": {
         "ru": "Английский",
         "en": "English"
+    },
+    "binds.explicitUpdatedMsg": {
+        "ru": "Источник обновлён явно",
+        "en": "Source updated explicitly"
+    },
+    "misc.success": {
+        "ru": "Успех",
+        "en": "Success"
     }
 }
 

@@ -54,29 +54,59 @@ namespace Lab1.ViewModels
             }
         }
 
-        private async System.Threading.Tasks.Task SwitchLanguageAsync(string code)
+        private async Task SwitchLanguageAsync(string code)
         {
-            if (code == "en")
+            try
             {
-                try
+                int onlineCount = 0;
+
+                if (code == "en")
+                    OnlineTranslationService.EnsureEnglishFromCache(LocalizationService.AppKeys.Keys);
+
+                Loc.Instance.CurrentLanguage = code;
+                RefreshTranslations();
+
+                if (code == "en")
                 {
-                    await OnlineTranslationService.EnsureEnglishLoadedAsync(LocalizationService.AppKeys.Keys);
-                }
-                catch
-                {
-                    // Нет сети — английский из JSON-словаря
-                    OnlineTranslationService.ApplyFallback(LocalizationService.EnglishFallback);
+                    try
+                    {
+                        onlineCount = await OnlineTranslationService.LoadMissingFromNetworkAsync(
+                            LocalizationService.AppKeys.Keys);
+
+                        System.Diagnostics.Debug.WriteLine(
+                            onlineCount > 0
+                                ? $"[LOC] English: из сети получено {onlineCount} переводов"
+                                : "[LOC] English: сеть не дала переводов");
+                    }
+                    finally
+                    {
+                        // Запас — строго последним: только то, чего нет ни в кэше, ни в сети
+                        bool fallbackUsed = OnlineTranslationService.ApplyFallback(
+                            LocalizationService.EnglishFallback);
+
+                        if (fallbackUsed)
+                            RefreshTranslations();
+
+                        // Переводы могли добавиться уже ПОСЛЕ смены CurrentLanguage —
+                        // {Tr}-привязки об этом не узнают. Переустанавливаем язык,
+                        // чтобы все {Tr}-выражения пересчитались с новыми словарями.
+                        if (onlineCount > 0 || fallbackUsed)
+                        {
+                            Loc.Instance.CurrentLanguage = "ru";
+                            Loc.Instance.CurrentLanguage = code;
+                        }
+                    }
                 }
             }
-
-            // Смену языка делаем только ПОСЛЕ загрузки переводов,
-            // иначе строки через {Tr} не перерисуются
-            Loc.Instance.CurrentLanguage = code;
-            RefreshTranslations();
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine(
+                    $"[LOC] ОШИБКА SwitchLanguageAsync: {ex.GetType().Name}: {ex.Message}");
+            }
         }
 
 
-        
+
         private string LanguageCodeFromLabel(string label) =>
             LanguageCodes.FirstOrDefault(c => Loc.Tr("language." + c) == label);
 
@@ -332,13 +362,16 @@ namespace Lab1.ViewModels
             ChangeOneWayCommand = new RelayCommand(_ =>
                 OneWayText = Loc.Tr("binds.onewayUpdated") + " " + DateTime.Now.ToString("HH:mm:ss"));
 
+
             UpdateExplicitCommand = new RelayCommand(param =>
             {
                 if (param is TextBox tb)
                 {
                     var binding = tb.GetBindingExpression(TextBox.TextProperty);
                     binding?.UpdateSource();
-                    MessageBox.Show("Источник обновлен явно \nТекущее значение в VM: " + ExplicitText, "Успех");
+                    MessageBox.Show(
+                        Loc.Tr("binds.explicitUpdatedMsg") + " " + ExplicitText,
+                        Loc.Tr("misc.success"));
                 }
             });
         }

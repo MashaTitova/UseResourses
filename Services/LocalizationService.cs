@@ -55,16 +55,6 @@ namespace Lab1.Services
                 jsonLoader.LoadFromString(filtered, LocalizationLoader.Instance, "translate.loc.json");
             }
 
-            // Английский офлайн-запас — тем же механизмом, что и русский.
-            // Онлайн-API потом перекроет эти ключи поверх, когда появится сеть.
-            if (EnglishFallback.Count > 0)
-            {
-                var enJson = JsonSerializer.Serialize(EnglishFallback.ToDictionary(
-                    p => p.Key,
-                    p => new Dictionary<string, string> { ["en"] = p.Value }));
-                jsonLoader.LoadFromString(enJson, LocalizationLoader.Instance, "en-fallback.loc.json");
-            }
-
             RegisterFrenchFromResx(jsonLoader);
 
             Loc.Instance.CurrentLanguage = "ru";
@@ -88,7 +78,6 @@ namespace Lab1.Services
             Assembly sourceAsm = asm;
             string resourceName = allResources.FirstOrDefault(n => n.EndsWith("FrStrings.fr.resources"));
 
-            // Сателлит fr\AppResources.resources.dll — SDK кладёт resx с суффиксом культуры туда
             if (resourceName == null)
             {
                 var satPath = Path.Combine(
