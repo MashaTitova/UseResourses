@@ -54,49 +54,37 @@ namespace Lab1.ViewModels
             }
         }
 
+        private int _switchGeneration; // добавь это поле рядом с _currentLanguageCode
+
         private async Task SwitchLanguageAsync(string code)
         {
+            int gen = ++_switchGeneration;
             try
             {
-                int onlineCount = 0;
-
-                if (code == "en")
-                    OnlineTranslationService.EnsureEnglishFromCache(LocalizationService.AppKeys.Keys);
-
-                Loc.Instance.CurrentLanguage = code;
-                RefreshTranslations();
-
                 if (code == "en")
                 {
-                    try
-                    {
-                        onlineCount = await OnlineTranslationService.LoadMissingFromNetworkAsync(
-                            LocalizationService.AppKeys.Keys);
+                    // 1. Кэш — мгновенно, без сети
+                    OnlineTranslationService.EnsureEnglishFromCache(LocalizationService.AppKeys.Keys);
 
-                        System.Diagnostics.Debug.WriteLine(
-                            onlineCount > 0
-                                ? $"[LOC] English: из сети получено {onlineCount} переводов"
-                                : "[LOC] English: сеть не дала переводов");
-                    }
-                    finally
-                    {
-                        // Запас — строго последним: только то, чего нет ни в кэше, ни в сети
-                        bool fallbackUsed = OnlineTranslationService.ApplyFallback(
-                            LocalizationService.EnglishFallback);
+                    // 2. Сеть — только недостающие ключи, с общим лимитом времени
+                    int onlineCount = await OnlineTranslationService.LoadMissingFromNetworkAsync(
+                        LocalizationService.AppKeys.Keys);
 
-                        if (fallbackUsed)
-                            RefreshTranslations();
+                    System.Diagnostics.Debug.WriteLine(
+                        onlineCount > 0
+                            ? $"[LOC] English: из сети получено {onlineCount} переводов"
+                            : "[LOC] English: сеть не дала переводов");
 
-                        // Переводы могли добавиться уже ПОСЛЕ смены CurrentLanguage —
-                        // {Tr}-привязки об этом не узнают. Переустанавливаем язык,
-                        // чтобы все {Tr}-выражения пересчитались с новыми словарями.
-                        if (onlineCount > 0 || fallbackUsed)
-                        {
-                            Loc.Instance.CurrentLanguage = "ru";
-                            Loc.Instance.CurrentLanguage = code;
-                        }
-                    }
+                    // 3. Запас — после сетевой попытки, ещё ДО смены языка
+                    OnlineTranslationService.ApplyFallback(LocalizationService.EnglishFallback);
                 }
+
+                // Пока готовился словарь, выбор мог смениться — тогда не трогаем язык
+                if (gen != _switchGeneration) return;
+
+                // Словарь готов — только теперь меняем язык: {Tr} не увидит голых ключей
+                Loc.Instance.CurrentLanguage = code;
+                RefreshTranslations();
             }
             catch (Exception ex)
             {
@@ -104,7 +92,6 @@ namespace Lab1.ViewModels
                     $"[LOC] ОШИБКА SwitchLanguageAsync: {ex.GetType().Name}: {ex.Message}");
             }
         }
-
 
 
         private string LanguageCodeFromLabel(string label) =>

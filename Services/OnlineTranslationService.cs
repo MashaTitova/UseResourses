@@ -8,7 +8,6 @@ using System.Linq;
 using System.Net.Http;
 using System.Text.Json;
 using System.Threading.Tasks;
-using System.Windows.Input;
 
 namespace Lab1.Services
 {
@@ -31,11 +30,15 @@ namespace Lab1.Services
                 if (Cache.TryGetValue(key, out var text))
                     toRegister[key] = text;
 
+            System.Diagnostics.Debug.WriteLine(
+                $"[LOC] EnsureEnglishFromCache: из кэша зарегистрировано {toRegister.Count} записей");
+
             Register(toRegister);
             return toRegister.Count;
         }
 
         // Этап 2 (фоновый): в сеть уходят ТОЛЬКО ключи, которых нет в кэше.
+        // Ограничена общим лимитом времени и числом подряд идущих отказов.
         // Возвращает число реально полученных из сети переводов.
         public static async Task<int> LoadMissingFromNetworkAsync(IEnumerable<string> keys)
         {
@@ -44,9 +47,11 @@ namespace Lab1.Services
 
             int onlineCount = 0;
             const int batch = 3;
-            bool firstBatchHadSuccess = false;
+            const int maxConsecutiveFailures = 2;      // две подряд пустые партии — сеть мертва
+            var deadline = DateTime.UtcNow.AddSeconds(10); // общий бюджет всей сетевой фазы
+            int consecutiveFailures = 0;
 
-            for (int i = 0; i < missing.Count; i += batch)
+            for (int i = 0; i < missing.Count && DateTime.UtcNow < deadline; i += batch)
             {
                 var chunk = missing.Skip(i).Take(batch).ToList();
                 var translations = await Task.WhenAll(chunk.Select(async key =>
@@ -56,8 +61,7 @@ namespace Lab1.Services
                          : null)));
 
                 int batchOk = translations.Count(t => t.Text != null);
-                if (i == 0)
-                    firstBatchHadSuccess = batchOk > 0;
+                consecutiveFailures = batchOk == 0 ? consecutiveFailures + 1 : 0;
 
                 var fresh = new Dictionary<string, string>();
                 foreach (var (key, text) in translations)
@@ -70,26 +74,10 @@ namespace Lab1.Services
 
                 Register(fresh);
 
-                // Первая партия пустая — сеть не работает, дальше не ждём
-                if (batchOk == 0 && i == 0)
+                if (consecutiveFailures >= maxConsecutiveFailures)
                 {
-                    System.Diagnostics.Debug.WriteLine("[LOC] Сеть недоступна, перевод из сети пропущен");
+                    System.Diagnostics.Debug.WriteLine("[LOC] Сеть недоступна, перевод из сети остановлен");
                     break;
-                }
-            }
-
-            // Вторая попытка — только если сеть в принципе жива
-            if (firstBatchHadSuccess)
-            {
-                var failed = missing.Where(k => !Cache.ContainsKey(k)).ToList();
-                foreach (var key in failed)
-                {
-                    if (!LocalizationService.AppKeys.TryGetValue(key, out var src)) continue;
-                    var text = await TranslateToEnglishAsync(src);
-                    if (text == null) continue;
-                    Cache[key] = text;
-                    Register(new Dictionary<string, string> { [key] = text });
-                    onlineCount++;
                 }
             }
 
@@ -100,18 +88,25 @@ namespace Lab1.Services
         }
 
 
-        // Запас: регистрируем только то, чего нет в кэше — без дублей
-        // Сети нет и кэша нет — английский из JSON-словаря
+        // Запас: регистрируем только то, чего нет в кэше — без дублей.
+        // Сети нет и кэша нет — английский из JSON-словаря.
         public static bool ApplyFallback(IReadOnlyDictionary<string, string> fallback)
         {
+            System.Diagnostics.Debug.WriteLine(
+                $"[LOC] ApplyFallback: в запасе {fallback?.Count ?? -1} записей");
+
+            if (fallback == null || fallback.Count == 0) return false;
+
             var missing = fallback.Where(p => !Cache.ContainsKey(p.Key))
                                   .ToDictionary(p => p.Key, p => p.Value);
+
+            System.Diagnostics.Debug.WriteLine(
+                $"[LOC] ApplyFallback: регистрирую {missing.Count} записей");
+
             if (missing.Count == 0) return false;
             Register(missing);
             return true;
         }
-
-
 
         private static void Register(IReadOnlyDictionary<string, string> dict)
         {
@@ -135,7 +130,8 @@ namespace Lab1.Services
                 string source = text.Replace("{0}", open + "0" + close);
 
                 string url = "https://api.mymemory.translated.net/get?q=" +
-                             Uri.EscapeDataString(source) + "&langpair=ru|en";
+                             Uri.EscapeDataString(source) +
+                             "&langpair=ru|en&de=lab1.translation@example.com";
 
                 string json = await Http.GetStringAsync(url);
                 using var doc = JsonDocument.Parse(json);
@@ -168,7 +164,6 @@ namespace Lab1.Services
                     $"[NET] ошибка запроса: {ex.GetType().Name}: {ex.Message}");
                 return null;
             }
-
         }
 
         private static void LoadDiskCache()
@@ -180,7 +175,11 @@ namespace Lab1.Services
                 if (data == null) return;
                 foreach (var (key, text) in data) Cache.TryAdd(key, text);
             }
-            catch { }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine(
+                    $"[LOC] ОШИБКА чтения кэша: {ex.GetType().Name}: {ex.Message}");
+            }
         }
 
         private static void SaveDiskCache()
@@ -200,6 +199,5 @@ namespace Lab1.Services
                     $"[LOC] ОШИБКА сохранения кэша: {ex.GetType().Name}: {ex.Message}");
             }
         }
-
     }
 }
