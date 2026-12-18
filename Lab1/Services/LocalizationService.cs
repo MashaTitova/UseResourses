@@ -117,12 +117,6 @@ namespace Lab1.Services
 
             System.Diagnostics.Debug.WriteLine($"[LOC] Французский из resx: {frDict.Count} строк");
 
-            System.Diagnostics.Debug.WriteLine(
-    $"[LOC] fr-проверка 'menus.file' = " +
-    $"{(frDict.TryGetValue("menus.file", out var f) ? f : "ОТСУТСТВУЕТ!")}");
-
-
-
         }
     }
 }

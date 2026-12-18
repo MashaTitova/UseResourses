@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="language.fr" xml:space="preserve"><value>Français</value></data>
+	<data name="app.title" xml:space="preserve"><value>Laboratoire 1-3</value></data>
+	<data name="tab.settings" xml:space="preserve"><value>Paramètres</value></data>
+	<data name="tab.palette" xml:space="preserve"><value>Palette de couleurs</value></data>
+	<data name="tab.controls" xml:space="preserve"><value>Contrôles</value></data>
+	<data name="tab.layouts" xml:space="preserve"><value>Conteneurs de mise en page</value></data>
+	<data name="tab.bindings" xml:space="preserve"><value>Types de liaison</value></data>
+	<data name="settings.personalization" xml:space="preserve"><value>Personnalisation</value></data>
+	<data name="settings.theme" xml:space="preserve"><value>Thème de l'application :</value></data>
+	<data name="settings.language" xml:space="preserve"><value>Langue de l'application :</value></data>
+	<data name="settings.font" xml:space="preserve"><value>Paramètres de police</value></data>
+	<data name="settings.fontStyle" xml:space="preserve"><value>Style de police :</value></data>
+	<data name="settings.fontSize" xml:space="preserve"><value>Taille de police :</value></data>
+	<data name="theme.light" xml:space="preserve"><value>Clair</value></data>
+	<data name="theme.dark" xml:space="preserve"><value>Sombre</value></data>
+	<data name="theme.system" xml:space="preserve"><value>Système</value></data>
+	<data name="palette.currentTheme" xml:space="preserve"><value>Thème actuel de l'application :</value></data>
+	<data name="palette.primary" xml:space="preserve"><value>Couleur principale</value></data>
+	<data name="palette.primaryName" xml:space="preserve"><value>Rose profond</value></data>
+	<data name="palette.accent" xml:space="preserve"><value>Couleur d'accent</value></data>
+	<data name="palette.accentName" xml:space="preserve"><value>Écran bleu de la mort</value></data>
+	<data name="palette.indicators" xml:space="preserve"><value>Couleurs indicatrices</value></data>
+	<data name="palette.successName" xml:space="preserve"><value>Vert pomme</value></data>
+	<data name="palette.errorName" xml:space="preserve"><value>Bismarck-furioso</value></data>
+	<data name="palette.infoName" xml:space="preserve"><value>Jaune signal</value></data>
+	<data name="palette.success" xml:space="preserve"><value>Succès</value></data>
+	<data name="palette.error" xml:space="preserve"><value>Erreur</value></data>
+	<data name="palette.info" xml:space="preserve"><value>Informations</value></data>
+	<data name="col.color" xml:space="preserve"><value>Couleur</value></data>
+	<data name="col.rgb" xml:space="preserve"><value>Code RGB</value></data>
+	<data name="col.name" xml:space="preserve"><value>Nom</value></data>
+	<data name="col.id" xml:space="preserve"><value>ID</value></data>
+	<data name="col.value" xml:space="preserve"><value>Valeur</value></data>
+	<data name="controls.buttons" xml:space="preserve"><value>Boutons (normaux, icônes, basculeurs)</value></data>
+	<data name="controls.primary" xml:space="preserve"><value>Principal</value></data>
+	<data name="controls.accent" xml:space="preserve"><value>Accent</value></data>
+	<data name="controls.primaryBtn" xml:space="preserve"><value>Principal</value></data>
+	<data name="controls.accentBtn" xml:space="preserve"><value>Accent</value></data>
+	<data name="controls.infoBtn" xml:space="preserve"><value>Info</value></data>
+	<data name="controls.regular" xml:space="preserve"><value>Normaux :</value></data>
+	<data name="controls.icons" xml:space="preserve"><value>Icônes :</value></data>
+	<data name="controls.toggles" xml:space="preserve"><value>Basculeurs :</value></data>
+	<data name="controls.inputs" xml:space="preserve"><value>Contrôles de saisie et de sélection</value></data>
+	<data name="controls.outputs" xml:space="preserve"><value>Éléments de sortie de texte</value></data>
+	<data name="controls.tree" xml:space="preserve"><value>TreeView</value></data>
+	<data name="controls.grid" xml:space="preserve"><value>DataGrid</value></data>
+	<data name="controls.progress" xml:space="preserve"><value>ProgressBar</value></data>
+	<data name="controls.tooltips" xml:space="preserve"><value>Infobulles</value></data>
+	<data name="controls.menus" xml:space="preserve"><value>Menus et menu contextuel</value></data>
+	<data name="controls.navigate" xml:space="preserve"><value>Survolez-moi</value></data>
+	<data name="controls.add" xml:space="preserve"><value>Ajouter</value></data>
+	<data name="controls.edit" xml:space="preserve"><value>Modifier</value></data>
+	<data name="controls.delete" xml:space="preserve"><value>Supprimer</value></data>
+	<data name="controls.copy" xml:space="preserve"><value>Copier</value></data>
+	<data name="controls.paste" xml:space="preserve"><value>Coller</value></data>
+	<data name="controls.source" xml:space="preserve"><value>Principal (Source)</value></data>
+	<data name="controls.target" xml:space="preserve"><value>Accent (Cible)</value></data>
+	<data name="controls.primaryLabel" xml:space="preserve"><value>Principal (Label)</value></data>
+	<data name="controls.accentLabel" xml:space="preserve"><value>Accent (Label)</value></data>
+	<data name="controls.successLabel" xml:space="preserve"><value>Succès (Label)</value></data>
+	<data name="controls.errorLabel" xml:space="preserve"><value>Erreur (Label)</value></data>
+	<data name="controls.infoLabel" xml:space="preserve"><value>Info (Label)</value></data>
+	<data name="controls.item1" xml:space="preserve"><value>Élément 1</value></data>
+	<data name="controls.item2" xml:space="preserve"><value>Élément 2</value></data>
+	<data name="controls.item3" xml:space="preserve"><value>Élément 3</value></data>
+	<data name="controls.variant1" xml:space="preserve"><value>Variante 1</value></data>
+	<data name="controls.variant2" xml:space="preserve"><value>Variante 2</value></data>
+	<data name="controls.variant3" xml:space="preserve"><value>Variante 3</value></data>
+	<data name="controls.importantText" xml:space="preserve"><value>Texte important</value></data>
+	<data name="controls.info1" xml:space="preserve"><value>Info 1</value></data>
+	<data name="controls.info2" xml:space="preserve"><value>Info 2</value></data>
+	<data name="controls.info3" xml:space="preserve"><value>Info 3</value></data>
+	<data name="controls.infoText" xml:space="preserve"><value>Texte d'information</value></data>
+	<data name="controls.errorItem1" xml:space="preserve"><value>Erreur 1</value></data>
+	<data name="controls.errorItem2" xml:space="preserve"><value>Erreur 2</value></data>
+	<data name="controls.errorItem3" xml:space="preserve"><value>Erreur 3</value></data>
+	<data name="rich.definedBy" xml:space="preserve"><value>Défini par la couleur :</value></data>
+	<data name="tooltips.primary" xml:space="preserve"><value>Ceci est l'infobulle de la couleur principale</value></data>
+	<data name="tooltips.accent" xml:space="preserve"><value>Ceci est l'infobulle de la couleur d'accent</value></data>
+	<data name="tooltips.success" xml:space="preserve"><value>Opération réussie</value></data>
+	<data name="tooltips.error" xml:space="preserve"><value>Une erreur s'est produite</value></data>
+	<data name="tooltips.info" xml:space="preserve"><value>Message d'information</value></data>
+	<data name="tooltips.copy" xml:space="preserve"><value>Copier les lignes sélectionnées du tableau</value></data>
+	<data name="tooltips.paste" xml:space="preserve"><value>Coller dans l'autre tableau</value></data>
+	<data name="menus.file" xml:space="preserve"><value>Fichier</value></data>
+	<data name="menus.edit" xml:space="preserve"><value>Édition</value></data>
+	<data name="menus.view" xml:space="preserve"><value>Affichage</value></data>
+	<data name="menus.help" xml:space="preserve"><value>Aide</value></data>
+	<data name="menus.new" xml:space="preserve"><value>Nouveau</value></data>
+	<data name="menus.open" xml:space="preserve"><value>Ouvrir</value></data>
+	<data name="menus.save" xml:space="preserve"><value>Enregistrer</value></data>
+	<data name="menus.exit" xml:space="preserve"><value>Quitter</value></data>
+	<data name="menus.cut" xml:space="preserve"><value>Couper</value></data>
+	<data name="menus.copy" xml:space="preserve"><value>Copier</value></data>
+	<data name="menus.zoomIn" xml:space="preserve"><value>Zoom avant</value></data>
+	<data name="menus.zoomOut" xml:space="preserve"><value>Zoom arrière</value></data>
+	<data name="menus.reset" xml:space="preserve"><value>Réinitialiser</value></data>
+	<data name="menus.about" xml:space="preserve"><value>À propos</value></data>
+	<data name="menus.ctxHint" xml:space="preserve"><value>Clic droit pour ouvrir le menu contextuel</value></data>
+	<data name="menus.ctxClick" xml:space="preserve"><value>Cliquez avec le bouton droit ici</value></data>
+	<data name="menus.errorUnavailable" xml:space="preserve"><value>Erreur : indisponible</value></data>
+	<data name="layouts.stack" xml:space="preserve"><value>StackPanel (sans retour à la ligne)</value></data>
+	<data name="layouts.grid" xml:space="preserve"><value>Grid (3x3)</value></data>
+	<data name="layouts.wrap" xml:space="preserve"><value>WrapPanel (retour à la ligne)</value></data>
+	<data name="layouts.dock" xml:space="preserve"><value>DockPanel (remplissage)</value></data>
+	<data name="layouts.canvas" xml:space="preserve"><value>Canvas (coordonnées)</value></data>
+	<data name="binds.oneWay" xml:space="preserve"><value>1. OneWay (unidirectionnelle : de ViewModel vers View uniquement)</value></data>
+	<data name="binds.twoWay" xml:space="preserve"><value>2. TwoWay (bidirectionnelle, UpdateSourceTrigger=PropertyChanged)</value></data>
+	<data name="binds.oneWayToSource" xml:space="preserve"><value>3. OneWayToSource (de View vers ViewModel uniquement, UpdateSourceTrigger=LostFocus)</value></data>
+	<data name="binds.explicit" xml:space="preserve"><value>4. Explicit (mise à jour explicite par commande)</value></data>
+	<data name="binds.changeOneWay" xml:space="preserve"><value>Modifier la source OneWay</value></data>
+	<data name="binds.updateExplicit" xml:space="preserve"><value>Mettre à jour la source explicitement (UpdateSource)</value></data>
+	<data name="binds.twoWayLive" xml:space="preserve"><value>Valeur dans ViewModel en ce moment : {0}</value></data>
+	<data name="binds.owtsHint" xml:space="preserve"><value>Tapez le texte ci-dessus. Il va dans le ViewModel, mais si la propriété change dans le code, l'interface ne se mettra pas à jour.</value></data>
+	<data name="binds.onewayText" xml:space="preserve"><value>Texte source (OneWay)</value></data>
+	<data name="binds.onewayUpdated" xml:space="preserve"><value>Mis à jour à</value></data>
+	<data name="binds.twoWayText" xml:space="preserve"><value>Modifiez-moi (TwoWay)</value></data>
+	<data name="binds.explicitText" xml:space="preserve"><value>Texte pour mise à jour explicite</value></data>
+	<data name="misc.newValue" xml:space="preserve"><value>Nouvelle valeur</value></data>
+	<data name="misc.changed" xml:space="preserve"><value>Modifié : </value></data>
+	<data name="misc.copySuffix" xml:space="preserve"><value> (copie)</value></data>
+	<data name="color.p1" xml:space="preserve"><value>Rose profond</value></data>
+	<data name="color.p2" xml:space="preserve"><value>Fraise sauvage (Crayola)</value></data>
+	<data name="color.p3" xml:space="preserve"><value>Magenta (Crayola)</value></data>
+	<data name="color.p4" xml:space="preserve"><value>Cerise claire (Crayola)</value></data>
+	<data name="color.p5" xml:space="preserve"><value>Amarante cerise clair</value></data>
+	<data name="color.p6" xml:space="preserve"><value>Rouge-violet modéré</value></data>
+	<data name="color.p7" xml:space="preserve"><value>Rose persan</value></data>
+	<data name="color.p8" xml:space="preserve"><value>Mauvéine, pourpre aniline</value></data>
+	<data name="color.p9" xml:space="preserve"><value>Fuchsia à la mode</value></data>
+	<data name="color.p10" xml:space="preserve"><value>Étoiles choquées</value></data>
+	<data name="color.p11" xml:space="preserve"><value>Rose extravagant (Crayola)</value></data>
+	<data name="color.a1" xml:space="preserve"><value>Écran bleu de la mort</value></data>
+	<data name="color.a2" xml:space="preserve"><value>Poussière bleue</value></data>
+	<data name="color.a3" xml:space="preserve"><value>Violet profond</value></data>
+	<data name="color.a4" xml:space="preserve"><value>Bleu ardoise foncé</value></data>
+	<data name="color.a5" xml:space="preserve"><value>Bleu-violet riche</value></data>
+	<data name="color.a6" xml:space="preserve"><value>Violet riche</value></data>
+	<data name="color.a7" xml:space="preserve"><value>Bleu cobalt</value></data>
+	<data name="color.a8" xml:space="preserve"><value>Bleu-violet (Crayola)</value></data>
+	<data name="color.a9" xml:space="preserve"><value>Azur bleu</value></data>
+	<data name="color.a10" xml:space="preserve"><value>Bleu royal</value></data>
+	<data name="color.a11" xml:space="preserve"><value>Bleu (Crayola)</value></data>
+	<data name="color.s1" xml:space="preserve"><value>Vert pomme</value></data>
+	<data name="color.s2" xml:space="preserve"><value>Vert citron</value></data>
+	<data name="color.s3" xml:space="preserve"><value>Citron vert</value></data>
+	<data name="color.s4" xml:space="preserve"><value>Vert vif</value></data>
+	<data name="color.s5" xml:space="preserve"><value>Vert pelouse</value></data>
+	<data name="color.s6" xml:space="preserve"><value>Chartreuse</value></data>
+	<data name="color.s7" xml:space="preserve"><value>Vert irlandais</value></data>
+	<data name="color.s8" xml:space="preserve"><value>Vert pastel foncé</value></data>
+	<data name="color.s9" xml:space="preserve"><value>Malachite</value></data>
+	<data name="color.s10" xml:space="preserve"><value>Vert criard</value></data>
+	<data name="color.s11" xml:space="preserve"><value>Vert printemps</value></data>
+	<data name="color.e1" xml:space="preserve"><value>Bismarck-furioso</value></data>
+	<data name="color.e2" xml:space="preserve"><value>Rouge-orange profond</value></data>
+	<data name="color.e3" xml:space="preserve"><value>Bordeaux</value></data>
+	<data name="color.e4" xml:space="preserve"><value>Rouge transport</value></data>
+	<data name="color.e5" xml:space="preserve"><value>Rouge-orange vif</value></data>
+	<data name="color.e6" xml:space="preserve"><value>Orange transport</value></data>
+	<data name="color.e7" xml:space="preserve"><value>Rouge tomate</value></data>
+	<data name="color.e8" xml:space="preserve"><value>Rouge signal</value></data>
+	<data name="color.e9" xml:space="preserve"><value>Rouge carmin</value></data>
+	<data name="color.e10" xml:space="preserve"><value>Rouge feu</value></data>
+	<data name="color.e11" xml:space="preserve"><value>Rouge corail</value></data>
+	<data name="color.i1" xml:space="preserve"><value>Jaune signal</value></data>
+	<data name="color.i2" xml:space="preserve"><value>Jaune verdâtre vif</value></data>
+	<data name="color.i3" xml:space="preserve"><value>Couleur Yandex</value></data>
+	<data name="color.i4" xml:space="preserve"><value>Ambre</value></data>
+	<data name="color.i5" xml:space="preserve"><value>Jaune sélectif</value></data>
+	<data name="color.i6" xml:space="preserve"><value>Jaune vif</value></data>
+	<data name="color.i7" xml:space="preserve"><value>Safran</value></data>
+	<data name="color.i8" xml:space="preserve"><value>Jaune brillant</value></data>
+	<data name="color.i9" xml:space="preserve"><value>Lever du soleil</value></data>
+	<data name="color.i10" xml:space="preserve"><value>Jaune safran</value></data>
+	<data name="color.i11" xml:space="preserve"><value>Poire</value></data>
+	<data name="data.accent.1" xml:space="preserve"><value>Abricot</value></data>
+	<data name="data.accent.2" xml:space="preserve"><value>Ananas</value></data>
+	<data name="data.accent.3" xml:space="preserve"><value>Pastèque</value></data>
+	<data name="data.success.1" xml:space="preserve"><value>Laver le chat</value></data>
+	<data name="data.success.2" xml:space="preserve"><value>Apprendre l'anglais</value></data>
+	<data name="data.success.3" xml:space="preserve"><value>Préparer le déjeuner</value></data>
+	<data name="data.mistake.1" xml:space="preserve"><value>Syntaxique</value></data>
+	<data name="data.mistake.2" xml:space="preserve"><value>Logique</value></data>
+	<data name="data.mistake.3" xml:space="preserve"><value>Ponctuation</value></data>
+	<data name="data.info.1" xml:space="preserve"><value>Début à 19h20</value></data>
+	<data name="data.info.2" xml:space="preserve"><value>Interdit de fumer</value></data>
+	<data name="data.info.3" xml:space="preserve"><value>Fin à 19h30</value></data>
+	<data name="tree.level1" xml:space="preserve"><value>Niveau 1</value></data>
+	<data name="tree.level21" xml:space="preserve"><value>Niveau 2.1</value></data>
+	<data name="tree.level22" xml:space="preserve"><value>Niveau 2.2</value></data>
+	<data name="tree.level31" xml:space="preserve"><value>Niveau 3.1</value></data>
+	<data name="tree.level12" xml:space="preserve"><value>Niveau 1.2</value></data>
+	<data name="tree.sectionA" xml:space="preserve"><value>Section A</value></data>
+	<data name="tree.subA1" xml:space="preserve"><value>Sous-section A1</value></data>
+	<data name="tree.subA2" xml:space="preserve"><value>Sous-section A2</value></data>
+	<data name="tree.sectionB" xml:space="preserve"><value>Section B</value></data>
+	<data name="tree.done" xml:space="preserve"><value>Terminé</value></data>
+	<data name="tree.task1" xml:space="preserve"><value>Tâche 1</value></data>
+	<data name="tree.task2" xml:space="preserve"><value>Tâche 2</value></data>
+	<data name="tree.inProgress" xml:space="preserve"><value>En cours</value></data>
+	<data name="tree.critical" xml:space="preserve"><value>Critiques</value></data>
+	<data name="tree.warning" xml:space="preserve"><value>Avertissement</value></data>
+	<data name="tree.warning1" xml:space="preserve"><value>Avertissement 1</value></data>
+	<data name="tree.help" xml:space="preserve"><value>Aide</value></data>
+	<data name="tree.rules" xml:space="preserve"><value>Règles</value></data>
+	<data name="language.ru" xml:space="preserve"><value>Russe</value></data>
+	<data name="language.en" xml:space="preserve"><value>Anglais</value></data>
+	<data name="binds.explicitUpdatedMsg" xml:space="preserve"><value>Source mis à jour explicitement</value></data>
+	<data name="misc.success" xml:space="preserve"><value>Succès</value></data>
+</root>
